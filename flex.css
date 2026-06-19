@@ -1,0 +1,22 @@
+.main{
+    display: flex;
+    
+}
+.card1{
+    height:100px;
+    width:100px;
+    background-color: brown;
+    border: 2px solid black;
+}
+.card2{
+    height:100px;
+    width:100px;
+    background-color:cadetblue;
+    border: 2px solid black;
+}
+.card3{
+    height:100px;
+    width:100px;
+    background-color:darkcyan;
+    border: 2px solid black;
+}
